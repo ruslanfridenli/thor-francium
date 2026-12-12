@@ -47,3 +47,4 @@
 - patch 50 — thor francium — token vitals
 - patch 51 — thor francium — token vitals
 - patch 52 — thor francium — token vitals
+- patch 58 — thor francium — token vitals
