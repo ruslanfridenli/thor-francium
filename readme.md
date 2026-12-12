@@ -1,6 +1,6 @@
-# Thor Francium — Token Vitals
+# thor francium — token vitals
 
-A memecoin contract checker: paste any token address and get live pair data from DexScreener plus a heuristic risk gauge (liquidity depth, buy/sell ratio, volume vs liquidity).
+a memecoin contract checker: paste any token address and get live pair data from dexscreener plus a heuristic risk gauge (liquidity depth, buy/sell ratio, volume vs liquidity).
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A memecoin contract checker: paste any token address and get live pair data from
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20typescript-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/thor-francium/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/thor-francium/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A memecoin contract checker: paste any token address and get live pair data from
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
-- Live pair lookup via DexScreener API
-- Heuristic risk score 0-100 with gauge
-- Liquidity, volume and buy/sell analysis
-- Works with any EVM/Solana token address
-- One-click demo token
-- English/German interface
+- live pair lookup via dexscreener api
+- heuristic risk score 0-100 with gauge
+- liquidity, volume and buy/sell analysis
+- works with any evm/solana token address
+- one-click demo token
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/thor-francium.git
@@ -40,26 +40,26 @@ cd thor-francium
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Thor Francium — Token-Vitals
+### thor francium — token-vitals
 
-Ein Memecoin-Contract-Checker: Token-Adresse eingeben und Live-Pair-Daten von DexScreener plus heuristische Risikoanzeige erhalten (Liquidität, Buy/Sell-Verhältnis, Volumen).
+ein memecoin-contract-checker: token-adresse eingeben und live-pair-daten von dexscreener plus heuristische risikoanzeige erhalten (liquidität, buy/sell-verhältnis, volumen).
 
-### Funktionen
+### funktionen
 
-- Live-Pair-Abfrage über DexScreener-API
-- Heuristischer Risiko-Score 0-100 mit Gauge
-- Analyse von Liquidität, Volumen und Buy/Sell
-- Funktioniert mit jeder EVM-/Solana-Token-Adresse
-- Demo-Token per Klick
-- Englische/deutsche Oberfläche
+- live-pair-abfrage über dexscreener-api
+- heuristischer risiko-score 0-100 mit gauge
+- analyse von liquidität, volumen und buy/sell
+- funktioniert mit jeder evm-/solana-token-adresse
+- demo-token per klick
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/thor-francium.git
@@ -67,18 +67,14 @@ cd thor-francium
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
