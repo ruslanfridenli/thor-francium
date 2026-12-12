@@ -6,3 +6,4 @@
 - patch 9 — thor francium — token vitals
 - patch 10 — thor francium — token vitals
 - patch 11 — thor francium — token vitals
+- patch 12 — thor francium — token vitals
