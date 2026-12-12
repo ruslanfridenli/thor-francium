@@ -2,3 +2,4 @@
 - patch 1 — thor francium — token vitals
 - patch 2 — thor francium — token vitals
 - patch 7 — thor francium — token vitals
+- patch 8 — thor francium — token vitals
