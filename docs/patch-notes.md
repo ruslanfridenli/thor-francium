@@ -19,3 +19,4 @@
 - patch 22 — thor francium — token vitals
 - patch 23 — thor francium — token vitals
 - patch 24 — thor francium — token vitals
+- patch 25 — thor francium — token vitals
